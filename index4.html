@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Ordering System</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">🍔 FoodExpress</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#foods">Order Foods</a></li>
+            <li><a href="#cart-section">Cart 🛒 <span id="cart-count">0</span></a></li>
+            <li><a href="#special">Special Menu</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Delicious Food Delivered To You</h1>
+            <p>Fresh, Fast & Tasty Food at Your Doorstep</p>
+            <button onclick="scrollToFoods()">Order Now</button>
+        </div>
+    </section>
+
+    <!-- Food Items -->
+    <section class="foods-section" id="foods">
+        <h2>Our Food Menu</h2>
+
+        <div class="food-container" id="food-container">
+            <!-- JS Food Cards -->
+        </div>
+    </section>
+
+    <!-- Food Details -->
+    <section class="details-section">
+        <h2>Food Details</h2>
+
+        <div class="food-details" id="food-details">
+            <p>Click on a food item to view details</p>
+        </div>
+    </section>
+
+    <!-- Special Menu -->
+    <section class="special-menu" id="special">
+        <h2>Chef's Special Menu</h2>
+
+        <div class="special-box">
+            <h3>🔥 Special Combo Offer</h3>
+            <p>Burger + Fries + Cold Drink = ₹199</p>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart-section" id="cart-section">
+        <h2>Your Cart</h2>
+
+        <div id="cart-items">
+            <p>No items added</p>
+        </div>
+
+        <h3>Total Amount: ₹<span id="total">0</span></h3>
+
+        <button class="order-btn" onclick="showSummary()">
+            Place Order
+        </button>
+    </section>
+
+    <!-- Order Summary -->
+    <section class="summary-section" id="summary-section">
+        <h2>Order Summary</h2>
+
+        <div id="summary-items"></div>
+
+        <h3>Total Bill: ₹<span id="summary-total">0</span></h3>
+
+        <button class="payment-btn" onclick="paymentGateway()">
+            Proceed To Payment
+        </button>
+    </section>
+
+    <!-- Payment Section -->
+    <section class="payment-section" id="payment-section">
+        <h2>Payment Gateway</h2>
+
+        <p>Select Payment Method</p>
+
+        <select>
+            <option>UPI</option>
+            <option>Debit Card</option>
+            <option>Cash On Delivery</option>
+        </select>
+
+        <button onclick="placeOrder()">
+            Confirm Payment
+        </button>
+
+        <h3 id="order-status"></h3>
+    </section>
+
+    <script src="script4.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff5722;
+    padding: 15px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: yellow;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.hero-content button {
+    padding: 12px 25px;
+    border: none;
+    background: #ff5722;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.hero-content button:hover {
+    background-color: darkred;
+}
+
+/* Food Section */
+.foods-section {
+    padding: 50px;
+    text-align: center;
+}
+
+.foods-section h2 {
+    margin-bottom: 30px;
+    font-size: 35px;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: scale(1.05);
+}
+
+.food-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    margin: 10px 0;
+}
+
+.food-card p {
+    padding: 0 10px;
+}
+
+.food-card button {
+    background: #ff5722;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Details Section */
+.details-section {
+    padding: 50px;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.food-details {
+    margin-top: 20px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Special Menu */
+.special-menu {
+    padding: 50px;
+    text-align: center;
+}
+
+.special-box {
+    background: #ff5722;
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 60%;
+    margin: auto;
+}
+
+/* Cart Section */
+.cart-section {
+    padding: 50px;
+    background: #f8f8f8;
+    text-align: center;
+}
+
+.order-btn {
+    background: green;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Summary Section */
+.summary-section {
+    padding: 50px;
+    text-align: center;
+    display: none;
+}
+
+/* Payment Section */
+.payment-section {
+    padding: 50px;
+    text-align: center;
+    display: none;
+}
+
+.payment-section select {
+    padding: 10px;
+    margin: 20px;
+}
+
+.payment-section button {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    .food-details,
+    .special-box {
+        width: 90%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+}
